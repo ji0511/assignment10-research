@@ -1,0 +1,7 @@
+﻿plan_code,plan_date,plan_expected_minutes,success_criteria,task_code,task_title,due_date,task_expected_minutes,status,execution_record,started_at,ended_at,actual_minutes
+A,2026-12-19,2,아침 공복에 먹기,A1,아침에 공복에 챙겨먹기,2026-12-19,1,completed,yes,2026-12-19 09:35:50.27+00,2026-12-19 09:37:50.128+00,1
+A,2026-12-19,2,아침 공복에 먹기,A2,물도 함께 섭취하기,2026-12-19,1,pending,no,,,
+A,2026-12-19,2,아침 공복에 먹기,A3,섭취하고 체크리스트에 했다고 기록하기,2026-12-19,1,pending,no,,,
+A,2026-12-19,2,아침 공복에 먹기,A4,가족들도 유산균 챙겨주기,2026-12-19,1,pending,no,,,
+A,2026-12-19,2,아침 공복에 먹기,A5,일주일동안 잘 지켰는지 확인하기,2026-12-19,1,pending,no,,,
+B,2026-12-20,1,저녁 식후에 챙겨먹기,B1,오메가 먹기,2026-12-20,1,pending,no,,,
